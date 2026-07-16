@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: datastore-ai
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 -m streamlit run app.py --server.port $PORT --server.headless true --server.address 0.0.0.0
+    envVars:
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GITHUB_MODEL
+        value: gpt-4o

@@ -1,3 +1,13 @@
+---
+title: DataStore AI
+emoji: ⚡
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # DataStore AI — Streamlit Edition
 
 Natural-language → SQL → results, powered by GitHub Copilot. No rate limits.
